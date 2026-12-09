@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @sravanpr
-- 👀 I’m interested in etical hacking,3d printing,coding,AI,origami
+- 👀 I’m interested in ethical hacking,3d printing,coding,AI,origami
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
