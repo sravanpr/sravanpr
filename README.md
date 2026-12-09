@@ -4,9 +4,9 @@
 
 **Full-Stack Developer • Serverless & Enterprise Systems • Hardware Tinkerer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/YOUR_LINKEDIN](https://www.linkedin.com/in/sravan-pr/))
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](http://sravanpr.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sravanpsr123@gmail.com)
 
 </div>
 
@@ -70,4 +70,4 @@ I'm a Computer Science engineer who bridges **enterprise legacy systems** and **
 
 - 🏋️ Early-morning strength training & calisthenics
 - ⌚ Mechanical & analog watch enthusiast
-- 🏴‍☠️ Always chasing the next adventure (*One Piece* & *Bleach* fan)
+- 🏴‍☠️ Always chasing the next adventure (*One Piece* fan)
